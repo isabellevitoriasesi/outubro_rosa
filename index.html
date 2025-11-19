@@ -11,12 +11,16 @@
     <header class="header">
         <div class="container">
             <div class="header-content">
-                <h1 class="logo">Outubro Rosa</h1>
+                <h1 class="logo" data-i18n="logo">Outubro Rosa</h1>
                 <nav class="nav">
-                    <a href="#sobre">Sobre</a>
-                    <a href="#prevencao">Prevenção</a>
-                    <a href="#sinais">Sinais</a>
-                    <a href="#oque-fazer">O Que Fazer</a>
+                    <a href="#sobre" data-i18n="nav-about">Sobre</a>
+                    <a href="#prevencao" data-i18n="nav-prevention">Prevenção</a>
+                    <a href="#sinais" data-i18n="nav-signs">Sinais</a>
+                    <a href="#oque-fazer" data-i18n="nav-action">O Que Fazer</a>
+                    <!-- Added language toggle button -->
+                    <button id="langToggle" class="lang-toggle" aria-label="Change language">
+                        <span id="currentLang">PT</span>
+                    </button>
                 </nav>
             </div>
         </div>
@@ -26,8 +30,8 @@
         <section class="hero">
             <div class="container">
                 <div class="hero-content">
-                    <h2 class="hero-title">Cuidar de você é um ato de amor</h2>
-                    <p class="hero-subtitle">A prevenção e o diagnóstico precoce salvam vidas. Conheça seus direitos e cuide da sua saúde.</p>
+                    <h2 class="hero-title" data-i18n="hero-title">Cuidar de você é um ato de amor</h2>
+                    <p class="hero-subtitle" data-i18n="hero-subtitle">A prevenção e o diagnóstico precoce salvam vidas. Conheça seus direitos e cuide da sua saúde.</p>
                 </div>
             </div>
         </section>
@@ -35,12 +39,12 @@
         <section id="sobre" class="section">
             <div class="container">
                 <div class="section-header">
-                    <span class="section-tag">Sobre</span>
-                    <h2 class="section-title">O que é o Outubro Rosa?</h2>
+                    <span class="section-tag" data-i18n="about-tag">Sobre</span>
+                    <h2 class="section-title" data-i18n="about-title">O que é o Outubro Rosa?</h2>
                 </div>
                 <div class="content-wrapper">
-                    <p class="lead-text">O Outubro Rosa é um movimento internacional de conscientização sobre o câncer de mama que ocorre em outubro para alertar sobre a prevenção e o diagnóstico precoce da doença.</p>
-                    <p>A campanha, iniciada nos anos 90, foca na importância de hábitos saudáveis, exames regulares como a mamografia e de exames de rotina para o câncer de colo do útero, como o Papanicolau e o teste de DNA-HPV.</p>
+                    <p class="lead-text" data-i18n="about-lead">O Outubro Rosa é um movimento internacional de conscientização sobre o câncer de mama que ocorre em outubro para alertar sobre a prevenção e o diagnóstico precoce da doença.</p>
+                    <p data-i18n="about-text">A campanha, iniciada nos anos 90, foca na importância de hábitos saudáveis, exames regulares como a mamografia e de exames de rotina para o câncer de colo do útero, como o Papanicolau e o teste de DNA-HPV.</p>
                 </div>
             </div>
         </section>
@@ -48,29 +52,29 @@
         <section id="prevencao" class="section section-alt">
             <div class="container">
                 <div class="section-header">
-                    <span class="section-tag">Prevenção</span>
-                    <h2 class="section-title">Prevenção e Diagnóstico</h2>
+                    <span class="section-tag" data-i18n="prevention-tag">Prevenção</span>
+                    <h2 class="section-title" data-i18n="prevention-title">Prevenção e Diagnóstico</h2>
                 </div>
                 <div class="grid">
                     <div class="card">
                         <div class="card-number">01</div>
-                        <h3 class="card-title">Mamografia</h3>
-                        <p>A mamografia é recomendada a cada dois anos para mulheres de 50 a 74 anos, mas o acesso é garantido a partir dos 40 anos, com orientação sobre riscos e benefícios.</p>
+                        <h3 class="card-title" data-i18n="card1-title">Mamografia</h3>
+                        <p data-i18n="card1-text">A mamografia é recomendada a cada dois anos para mulheres de 50 a 74 anos, mas o acesso é garantido a partir dos 40 anos, com orientação sobre riscos e benefícios.</p>
                     </div>
                     <div class="card">
                         <div class="card-number">02</div>
-                        <h3 class="card-title">Hábitos Saudáveis</h3>
-                        <p>Adotar uma alimentação equilibrada, praticar atividades físicas, controlar o peso, não fumar e evitar o consumo de álcool são essenciais para a prevenção.</p>
+                        <h3 class="card-title" data-i18n="card2-title">Hábitos Saudáveis</h3>
+                        <p data-i18n="card2-text">Adotar uma alimentação equilibrada, praticar atividades físicas, controlar o peso, não fumar e evitar o consumo de álcool são essenciais para a prevenção.</p>
                     </div>
                     <div class="card">
                         <div class="card-number">03</div>
-                        <h3 class="card-title">Câncer de Colo do Útero</h3>
-                        <p>Para mulheres de 25 a 64 anos, o Papanicolau a cada três anos (após dois exames anuais normais) ou o teste de DNA-HPV a cada cinco anos (se negativo) são recomendados.</p>
+                        <h3 class="card-title" data-i18n="card3-title">Câncer de Colo do Útero</h3>
+                        <p data-i18n="card3-text">Para mulheres de 25 a 64 anos, o Papanicolau a cada três anos (após dois exames anuais normais) ou o teste de DNA-HPV a cada cinco anos (se negativo) são recomendados.</p>
                     </div>
                     <div class="card">
                         <div class="card-number">04</div>
-                        <h3 class="card-title">Vacinação</h3>
-                        <p>A vacina contra o HPV é recomendada para meninas e meninos de 9 a 14 anos.</p>
+                        <h3 class="card-title" data-i18n="card4-title">Vacinação</h3>
+                        <p data-i18n="card4-text">A vacina contra o HPV é recomendada para meninas e meninos de 9 a 14 anos.</p>
                     </div>
                 </div>
             </div>
@@ -80,27 +84,27 @@
         <section id="sinais" class="section">
             <div class="container">
                 <div class="section-header">
-                    <span class="section-tag">Atenção</span>
-                    <h2 class="section-title">Sinais de alerta</h2>
+                    <span class="section-tag" data-i18n="signs-tag">Atenção</span>
+                    <h2 class="section-title" data-i18n="signs-title">Sinais de alerta</h2>
                 </div>
                 <div class="split-layout">
                     <div class="split-content">
-                        <p class="lead-text">É importante ficar atenta aos sinais e sintomas. A detecção precoce aumenta as chances de cura.</p>
+                        <p class="lead-text" data-i18n="signs-lead">É importante ficar atenta aos sinais e sintomas. A detecção precoce aumenta as chances de cura.</p>
                         <ul class="warning-list">
-                            <li>Nódulos (caroços) na mama ou axila</li>
-                            <li>Dor na mama ou no mamilo</li>
-                            <li>Alterações na pele da mama, como inchaço, vermelhidão ou aspecto de casca de laranja</li>
-                            <li>Secreção pelo mamilo</li>
-                            <li>Inversão do mamilo</li>
+                            <li data-i18n="sign1">Nódulos (caroços) na mama ou axila</li>
+                            <li data-i18n="sign2">Dor na mama ou no mamilo</li>
+                            <li data-i18n="sign3">Alterações na pele da mama, como inchaço, vermelhidão ou aspecto de casca de laranja</li>
+                            <li data-i18n="sign4">Secreção pelo mamilo</li>
+                            <li data-i18n="sign5">Inversão do mamilo</li>
                         </ul>
                         <div class="cta-box">
-                            <p><strong>Importante:</strong> Ao identificar qualquer alteração, procure imediatamente um médico. O diagnóstico precoce salva vidas.</p>
+                            <p><strong data-i18n="important">Importante:</strong> <span data-i18n="important-text">Ao identificar qualquer alteração, procure imediatamente um médico. O diagnóstico precoce salva vidas.</span></p>
                         </div>
                     </div>
                     <div class="split-visual">
                         <div class="visual-card">
                             <div class="visual-icon">🎗️</div>
-                            <p>O principal objetivo do movimento é conscientizar a população sobre a importância da informação e do diagnóstico precoce.</p>
+                            <p data-i18n="visual-text">O principal objetivo do movimento é conscientizar a população sobre a importância da informação e do diagnóstico precoce.</p>
                         </div>
                     </div>
                 </div>
@@ -110,33 +114,47 @@
         <section id="oque-fazer" class="section section-alt">
             <div class="container">
                 <div class="section-header">
-                    <span class="section-tag">Ação</span>
-                    <h2 class="section-title">O que você pode fazer</h2>
+                    <span class="section-tag" data-i18n="action-tag">Ação</span>
+                    <h2 class="section-title" data-i18n="action-title">O que você pode fazer</h2>
                 </div>
                 <div class="content-wrapper">
-                    <p class="lead-text">Pequenas ações podem fazer grande diferença na prevenção e detecção precoce do câncer.</p>
+                    <p class="lead-text" data-i18n="action-lead">Pequenas ações podem fazer grande diferença na prevenção e detecção precoce do câncer.</p>
                     
                     <div class="steps-grid">
                         <div class="step-card">
                             <div class="step-header">
-                                <span class="step-number">Passo 1</span>
-                                <h3>Hábitos Saudáveis</h3>
+                                <span class="step-number" data-i18n="step1-number">Passo 1</span>
+                                <h3 data-i18n="step1-title">Hábitos Saudáveis</h3>
                             </div>
-                            <p>Adote hábitos de vida saudáveis. Alimentação equilibrada e atividade física regular são fundamentais.</p>
+                            <p data-i18n="step1-text">Adote hábitos de vida saudáveis. Alimentação equilibrada e atividade física regular são fundamentais.</p>
                         </div>
                         <div class="step-card">
                             <div class="step-header">
-                                <span class="step-number">Passo 2</span>
-                                <h3>Exames de Rotina</h3>
+                                <span class="step-number" data-i18n="step2-number">Passo 2</span>
+                                <h3 data-i18n="step2-title">Exames de Rotina</h3>
                             </div>
-                            <p>Procure seu médico para exames de rotina, como mamografia e Papanicolau, conforme a recomendação de idade.</p>
+                            <p data-i18n="step2-text">Procure seu médico para exames de rotina, como mamografia e Papanicolau, conforme a recomendação de idade.</p>
                         </div>
                         <div class="step-card">
                             <div class="step-header">
-                                <span class="step-number">Passo 3</span>
-                                <h3>Conheça Seus Direitos</h3>
+                                <span class="step-number" data-i18n="step3-number">Passo 3</span>
+                                <h3 data-i18n="step3-title">Conheça Seus Direitos</h3>
                             </div>
-                            <p>Informe-se sobre os direitos das mulheres com câncer de mama, como a Lei da Mamografia (Lei nº 11.664/08) e a Lei da Reconstrução Mamária (Lei nº 12.802/13).</p>
+                            <p data-i18n="step3-text">Informe-se sobre os direitos das mulheres com câncer de mama, como a Lei da Mamografia (Lei nº 11.664/08) e a Lei da Reconstrução Mamária (Lei nº 12.802/13).</p>
+                        </div>
+                        <!-- Added WhatsApp contact card -->
+                        <div class="step-card whatsapp-card">
+                            <div class="step-header">
+                                <span class="step-number" data-i18n="step4-number">Passo 4</span>
+                                <h3 data-i18n="step4-title">Fale Conosco</h3>
+                            </div>
+                            <p data-i18n="step4-text">Tem dúvidas ou precisa de ajuda? Entre em contato conosco pelo WhatsApp.</p>
+                            <a href="https://wa.me/5511999999999?text=Olá!%20Gostaria%20de%20mais%20informações%20sobre%20o%20Outubro%20Rosa" class="whatsapp-button" target="_blank" rel="noopener noreferrer">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+                                </svg>
+                                <span data-i18n="whatsapp-button">Falar no WhatsApp</span>
+                            </a>
                         </div>
                     </div>
                 </div>
@@ -146,8 +164,8 @@
         <section class="section section-cta">
             <div class="container">
                 <div class="cta-content">
-                    <h2 class="cta-title">Sua saúde é sua prioridade</h2>
-                    <p class="cta-text">Não espere sentir algo diferente. Faça seus exames regularmente e cuide de você.</p>
+                    <h2 class="cta-title" data-i18n="cta-title">Sua saúde é sua prioridade</h2>
+                    <p class="cta-text" data-i18n="cta-text">Não espere sentir algo diferente. Faça seus exames regularmente e cuide de você.</p>
                 </div>
             </div>
         </section>
@@ -157,10 +175,151 @@
     <footer class="footer">
         <div class="container">
             <div class="footer-content">
-                <p>Outubro Rosa - Campanha de conscientização sobre o câncer de mama</p>
-                <p class="footer-note">Prevenção salva vidas</p>
+                <p data-i18n="footer-text">Outubro Rosa - Campanha de conscientização sobre o câncer de mama</p>
+                <p class="footer-note" data-i18n="footer-note">Prevenção salva vidas</p>
             </div>
         </div>
     </footer>
+
+    <!-- Added internationalization script -->
+    <script>
+        const translations = {
+            pt: {
+                'logo': 'Outubro Rosa',
+                'nav-about': 'Sobre',
+                'nav-prevention': 'Prevenção',
+                'nav-signs': 'Sinais',
+                'nav-action': 'O Que Fazer',
+                'hero-title': 'Cuidar de você é um ato de amor',
+                'hero-subtitle': 'A prevenção e o diagnóstico precoce salvam vidas. Conheça seus direitos e cuide da sua saúde.',
+                'about-tag': 'Sobre',
+                'about-title': 'O que é o Outubro Rosa?',
+                'about-lead': 'O Outubro Rosa é um movimento internacional de conscientização sobre o câncer de mama que ocorre em outubro para alertar sobre a prevenção e o diagnóstico precoce da doença.',
+                'about-text': 'A campanha, iniciada nos anos 90, foca na importância de hábitos saudáveis, exames regulares como a mamografia e de exames de rotina para o câncer de colo do útero, como o Papanicolau e o teste de DNA-HPV.',
+                'prevention-tag': 'Prevenção',
+                'prevention-title': 'Prevenção e Diagnóstico',
+                'card1-title': 'Mamografia',
+                'card1-text': 'A mamografia é recomendada a cada dois anos para mulheres de 50 a 74 anos, mas o acesso é garantido a partir dos 40 anos, com orientação sobre riscos e benefícios.',
+                'card2-title': 'Hábitos Saudáveis',
+                'card2-text': 'Adotar uma alimentação equilibrada, praticar atividades físicas, controlar o peso, não fumar e evitar o consumo de álcool são essenciais para a prevenção.',
+                'card3-title': 'Câncer de Colo do Útero',
+                'card3-text': 'Para mulheres de 25 a 64 anos, o Papanicolau a cada três anos (após dois exames anuais normais) ou o teste de DNA-HPV a cada cinco anos (se negativo) são recomendados.',
+                'card4-title': 'Vacinação',
+                'card4-text': 'A vacina contra o HPV é recomendada para meninas e meninos de 9 a 14 anos.',
+                'signs-tag': 'Atenção',
+                'signs-title': 'Sinais de alerta',
+                'signs-lead': 'É importante ficar atenta aos sinais e sintomas. A detecção precoce aumenta as chances de cura.',
+                'sign1': 'Nódulos (caroços) na mama ou axila',
+                'sign2': 'Dor na mama ou no mamilo',
+                'sign3': 'Alterações na pele da mama, como inchaço, vermelhidão ou aspecto de casca de laranja',
+                'sign4': 'Secreção pelo mamilo',
+                'sign5': 'Inversão do mamilo',
+                'important': 'Importante:',
+                'important-text': 'Ao identificar qualquer alteração, procure imediatamente um médico. O diagnóstico precoce salva vidas.',
+                'visual-text': 'O principal objetivo do movimento é conscientizar a população sobre a importância da informação e do diagnóstico precoce.',
+                'action-tag': 'Ação',
+                'action-title': 'O que você pode fazer',
+                'action-lead': 'Pequenas ações podem fazer grande diferença na prevenção e detecção precoce do câncer.',
+                'step1-number': 'Passo 1',
+                'step1-title': 'Hábitos Saudáveis',
+                'step1-text': 'Adote hábitos de vida saudáveis. Alimentação equilibrada e atividade física regular são fundamentais.',
+                'step2-number': 'Passo 2',
+                'step2-title': 'Exames de Rotina',
+                'step2-text': 'Procure seu médico para exames de rotina, como mamografia e Papanicolau, conforme a recomendação de idade.',
+                'step3-number': 'Passo 3',
+                'step3-title': 'Conheça Seus Direitos',
+                'step3-text': 'Informe-se sobre os direitos das mulheres com câncer de mama, como a Lei da Mamografia (Lei nº 11.664/08) e a Lei da Reconstrução Mamária (Lei nº 12.802/13).',
+                'step4-number': 'Passo 4',
+                'step4-title': 'Fale Conosco',
+                'step4-text': 'Tem dúvidas ou precisa de ajuda? Entre em contato conosco pelo WhatsApp.',
+                'whatsapp-button': 'Falar no WhatsApp',
+                'cta-title': 'Sua saúde é sua prioridade',
+                'cta-text': 'Não espere sentir algo diferente. Faça seus exames regularmente e cuide de você.',
+                'footer-text': 'Outubro Rosa - Campanha de conscientização sobre o câncer de mama',
+                'footer-note': 'Prevenção salva vidas'
+            },
+            en: {
+                'logo': 'Pink October',
+                'nav-about': 'About',
+                'nav-prevention': 'Prevention',
+                'nav-signs': 'Signs',
+                'nav-action': 'Take Action',
+                'hero-title': 'Taking care of yourself is an act of love',
+                'hero-subtitle': 'Prevention and early diagnosis save lives. Know your rights and take care of your health.',
+                'about-tag': 'About',
+                'about-title': 'What is Pink October?',
+                'about-lead': 'Pink October is an international breast cancer awareness movement that takes place in October to raise awareness about prevention and early diagnosis of the disease.',
+                'about-text': 'The campaign, initiated in the 90s, focuses on the importance of healthy habits, regular exams such as mammography, and routine exams for cervical cancer, such as Pap smear and HPV DNA test.',
+                'prevention-tag': 'Prevention',
+                'prevention-title': 'Prevention and Diagnosis',
+                'card1-title': 'Mammography',
+                'card1-text': 'Mammography is recommended every two years for women aged 50 to 74, but access is guaranteed from age 40, with guidance on risks and benefits.',
+                'card2-title': 'Healthy Habits',
+                'card2-text': 'Adopting a balanced diet, practicing physical activities, controlling weight, not smoking, and avoiding alcohol consumption are essential for prevention.',
+                'card3-title': 'Cervical Cancer',
+                'card3-text': 'For women aged 25 to 64, the Pap smear every three years (after two normal annual exams) or the HPV DNA test every five years (if negative) are recommended.',
+                'card4-title': 'Vaccination',
+                'card4-text': 'The HPV vaccine is recommended for girls and boys aged 9 to 14.',
+                'signs-tag': 'Warning',
+                'signs-title': 'Warning signs',
+                'signs-lead': 'It is important to be aware of signs and symptoms. Early detection increases the chances of cure.',
+                'sign1': 'Lumps in the breast or armpit',
+                'sign2': 'Pain in the breast or nipple',
+                'sign3': 'Changes in breast skin, such as swelling, redness, or orange peel appearance',
+                'sign4': 'Nipple discharge',
+                'sign5': 'Nipple inversion',
+                'important': 'Important:',
+                'important-text': 'If you identify any changes, seek medical attention immediately. Early diagnosis saves lives.',
+                'visual-text': 'The main goal of the movement is to raise awareness about the importance of information and early diagnosis.',
+                'action-tag': 'Action',
+                'action-title': 'What you can do',
+                'action-lead': 'Small actions can make a big difference in cancer prevention and early detection.',
+                'step1-number': 'Step 1',
+                'step1-title': 'Healthy Habits',
+                'step1-text': 'Adopt healthy lifestyle habits. Balanced diet and regular physical activity are fundamental.',
+                'step2-number': 'Step 2',
+                'step2-title': 'Routine Exams',
+                'step2-text': 'See your doctor for routine exams, such as mammography and Pap smear, according to age recommendations.',
+                'step3-number': 'Step 3',
+                'step3-title': 'Know Your Rights',
+                'step3-text': 'Learn about the rights of women with breast cancer, such as the Mammography Law (Law No. 11.664/08) and the Breast Reconstruction Law (Law No. 12.802/13).',
+                'step4-number': 'Step 4',
+                'step4-title': 'Contact Us',
+                'step4-text': 'Have questions or need help? Contact us via WhatsApp.',
+                'whatsapp-button': 'Chat on WhatsApp',
+                'cta-title': 'Your health is your priority',
+                'cta-text': "Don't wait to feel something different. Get your exams regularly and take care of yourself.",
+                'footer-text': 'Pink October - Breast cancer awareness campaign',
+                'footer-note': 'Prevention saves lives'
+            }
+        };
+
+        let currentLang = 'pt';
+
+        function changeLanguage(lang) {
+            currentLang = lang;
+            document.documentElement.lang = lang === 'pt' ? 'pt-BR' : 'en';
+            document.getElementById('currentLang').textContent = lang.toUpperCase();
+            
+            document.querySelectorAll('[data-i18n]').forEach(element => {
+                const key = element.getAttribute('data-i18n');
+                if (translations[lang][key]) {
+                    element.textContent = translations[lang][key];
+                }
+            });
+
+            localStorage.setItem('preferred-language', lang);
+        }
+
+        document.getElementById('langToggle').addEventListener('click', () => {
+            changeLanguage(currentLang === 'pt' ? 'en' : 'pt');
+        });
+
+        // Load saved language preference
+        const savedLang = localStorage.getItem('preferred-language');
+        if (savedLang && savedLang !== 'pt') {
+            changeLanguage(savedLang);
+        }
+    </script>
 </body>
 </html>

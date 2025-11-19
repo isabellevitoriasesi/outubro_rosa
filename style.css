@@ -63,6 +63,7 @@ body {
 .nav {
     display: flex;
     gap: 2rem;
+    align-items: center;
 }
 
 .nav a {
@@ -75,6 +76,28 @@ body {
 
 .nav a:hover {
     color: var(--primary);
+}
+
+/* Added language toggle button styles */
+.lang-toggle {
+    background: var(--primary);
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 0.5rem;
+    font-size: 0.875rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.1s;
+}
+
+.lang-toggle:hover {
+    background: var(--primary-dark);
+    transform: translateY(-1px);
+}
+
+.lang-toggle:active {
+    transform: translateY(0);
 }
 
 /* Modern hero section with gradient */
@@ -311,6 +334,39 @@ body {
     line-height: 1.6;
 }
 
+/* Added WhatsApp card and button styles */
+.whatsapp-card {
+    border-color: #25D366;
+    background: linear-gradient(135deg, #ffffff 0%, #f0fdf4 100%);
+}
+
+.whatsapp-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: #25D366;
+    color: white;
+    text-decoration: none;
+    padding: 0.875rem 1.5rem;
+    border-radius: 0.75rem;
+    font-weight: 600;
+    margin-top: 1rem;
+    transition: background 0.2s, transform 0.2s;
+}
+
+.whatsapp-button:hover {
+    background: #128C7E;
+    transform: translateY(-2px);
+}
+
+.whatsapp-button:active {
+    transform: translateY(0);
+}
+
+.whatsapp-button svg {
+    flex-shrink: 0;
+}
+
 /* Modern CTA section */
 .section-cta {
     background: var(--primary);
@@ -351,7 +407,12 @@ body {
 /* Enhanced responsive design */
 @media (max-width: 768px) {
     .nav {
-        display: none;
+        gap: 1rem;
+        flex-wrap: wrap;
+    }
+    
+    .nav a {
+        font-size: 0.8125rem;
     }
 
     .hero {
